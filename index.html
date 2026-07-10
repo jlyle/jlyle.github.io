@@ -101,6 +101,11 @@
 .svc h3 { font-family: "Newsreader", serif; font-size: 22px; margin: 0 0 8px; font-weight: 600; }
 .svc p { color: var(--ink-2); font-size: 14px; margin: 0 0 12px; line-height: 1.5; }
 .svc .price { font-family: "JetBrains Mono", monospace; font-size: 13px; color: var(--muted); }
+.svc-more { display: flex; flex-direction: column; justify-content: center; cursor: pointer; }
+.svc-more .svc-icon { background: transparent; border: 1px dashed var(--card-line); color: var(--coral-2); }
+[data-theme="dark"] .svc-more .svc-icon { color: var(--coral); }
+.svc-more .price { color: var(--coral-2); font-weight: 600; }
+[data-theme="dark"] .svc-more .price { color: var(--coral); }
 @media (max-width: 900px) { .services-grid { grid-template-columns: 1fr; } }
 
 /* Testimonials */
@@ -308,6 +313,14 @@
           <p>USAJobs / KSA-compliant resumes for GS-12 through SES. Includes assessment-questionnaire prep.</p>
           <div class="price">From $549</div>
         </div>
+        <a href="pricing.html" class="svc svc-more">
+          <div class="svc-icon">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </div>
+          <h3>See full pricing</h3>
+          <p>Compare all four packages, add-ons, and what's included in each.</p>
+          <div class="price">View pricing →</div>
+        </a>
       </div>
     </div>
   </section>

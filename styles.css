@@ -31,15 +31,18 @@
   --bg: #0b1322;
   --fg: #e8ecf3;
   --paper: #0b1322;
-  --paper-2: #111a2e;
+  /* Elevation ramp, each step a bit lighter than the last so alternating
+     section backgrounds and card surfaces read as deliberate layers
+     instead of a jarring jump: bg < paper-2 < card < card-line. */
+  --paper-2: #101a2e;
   --ink: #e8ecf3;
   --ink-2: #aab3c4;
   --muted: #8893a8;
-  --line: #1f2c47;
-  --card: #111a2e;
-  --card-line: #1f2c47;
+  --line: #24314d;
+  --card: #141f37;
+  --card-line: #2c3e63;
   --navy-100: #1a2742;
-  --shadow: 0 1px 0 rgba(0,0,0,.3), 0 12px 40px -16px rgba(0,0,0,.5);
+  --shadow: inset 0 1px 0 rgba(255,255,255,.05), 0 1px 0 rgba(0,0,0,.3), 0 20px 50px -20px rgba(0,0,0,.6);
   /* Brighten the coral text/link accent so it pops against dark backgrounds
      instead of the muddier shade tuned for light paper. */
   --coral-2: var(--coral);
@@ -143,6 +146,7 @@ button { font-family: inherit; cursor: pointer; }
   border: 1px solid var(--card-line);
   border-radius: var(--radius);
   padding: 24px;
+  box-shadow: var(--shadow);
 }
 
 /* Section */
