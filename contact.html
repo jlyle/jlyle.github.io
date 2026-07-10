@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en" data-theme="dark">
+<html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
@@ -12,7 +12,6 @@
 .page-head { padding: 64px 0 32px; }
 .page-head h1 { font-family: "Newsreader", serif; font-size: clamp(40px, 5vw, 64px); margin: 12px 0 16px; line-height: 1.05; letter-spacing: -.02em; font-weight: 500; }
 .page-head h1 em { font-style: italic; color: var(--coral-2); }
-[data-theme="dark"] .page-head h1 em { color: var(--coral); }
 .page-head p { font-size: 18px; color: var(--ink-2); max-width: 60ch; margin: 0; }
 
 .contact-grid { display: grid; grid-template-columns: 1.2fr 1fr; gap: 48px; padding-bottom: 80px; align-items: start; }
@@ -54,18 +53,16 @@
 .side-card h3 { font-family: "Newsreader", serif; font-size: 20px; margin: 0 0 8px; font-weight: 600; }
 .side-card p { color: var(--ink-2); font-size: 14px; margin: 0 0 14px; line-height: 1.5; }
 .side-card .pill { display: inline-flex; align-items: center; gap: 6px; padding: 5px 10px; background: var(--paper-2); border-radius: 100px; font-size: 12px; color: var(--ink-2); margin-bottom: 12px; font-family: "JetBrains Mono", monospace; }
-[data-theme="dark"] .side-card .pill { background: var(--navy-100); }
 .side-card .pill .dot { width: 6px; height: 6px; border-radius: 50%; background: #4ade80; }
 
 .contact-line { display: flex; gap: 12px; padding: 10px 0; border-top: 1px solid var(--card-line); align-items: center; font-size: 14px; }
 .contact-line:first-of-type { border-top: 0; padding-top: 0; }
 .contact-line .ic { width: 18px; height: 18px; color: var(--coral-2); flex-shrink: 0; }
-[data-theme="dark"] .contact-line .ic { color: var(--coral); }
 .contact-line .lbl { color: var(--muted); font-size: 12px; text-transform: uppercase; letter-spacing: .08em; min-width: 60px; }
 .contact-line .val { font-family: "JetBrains Mono", monospace; font-size: 13px; }
 
 .calendly {
-  background: var(--navy-900); color: var(--cream);
+  background: var(--navy-900); color: var(--paper);
   border-radius: 8px; padding: 28px;
   position: relative; overflow: hidden;
 }
@@ -90,7 +87,6 @@
 .mini-faq summary { font-size: 14px; font-weight: 500; cursor: pointer; list-style: none; display: flex; justify-content: space-between; align-items: center; }
 .mini-faq summary::-webkit-details-marker { display: none; }
 .mini-faq summary::after { content: "+"; font-family: "JetBrains Mono", monospace; color: var(--coral-2); }
-[data-theme="dark"] .mini-faq summary::after { color: var(--coral); }
 .mini-faq details[open] summary::after { content: "−"; }
 .mini-faq details p { color: var(--ink-2); font-size: 13px; margin: 8px 0 0; line-height: 1.5; }
 
@@ -105,9 +101,7 @@
   padding: 14px 16px; background: var(--paper-2); border: 1px solid var(--card-line);
   border-radius: 6px;
 }
-[data-theme="dark"] .direct { background: var(--navy-100); }
 .direct .ic { width: 32px; height: 32px; border-radius: 6px; background: var(--bg); display: grid; place-items: center; color: var(--coral-2); flex-shrink: 0; }
-[data-theme="dark"] .direct .ic { color: var(--coral); }
 .direct .info .lbl { font-size: 11px; color: var(--muted); text-transform: uppercase; letter-spacing: .08em; }
 .direct .info .val { font-family: "JetBrains Mono", monospace; font-size: 13px; font-weight: 500; }
 </style>

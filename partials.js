@@ -22,9 +22,6 @@
           </a>
           <div class="nav-links">${links}</div>
           <div class="nav-cta">
-            <button class="theme-toggle" onclick="toggleTheme()" aria-label="Toggle theme">
-              <svg id="theme-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg>
-            </button>
             <a href="account.html" class="btn btn-ghost btn-sm">Sign in</a>
             <a href="order.html" class="btn btn-coral btn-sm">Start a resume</a>
           </div>
@@ -85,27 +82,5 @@
     const footerMount = document.getElementById('footer-mount');
     if (navMount) navMount.outerHTML = renderNav(activePage);
     if (footerMount) footerMount.outerHTML = renderFooter();
-
-    // restore theme
-    const saved = localStorage.getItem('jm-theme') || 'dark';
-    document.documentElement.setAttribute('data-theme', saved);
-    updateThemeIcon();
   };
-
-  window.toggleTheme = function() {
-    const cur = document.documentElement.getAttribute('data-theme') || 'light';
-    const next = cur === 'light' ? 'dark' : 'light';
-    document.documentElement.setAttribute('data-theme', next);
-    localStorage.setItem('jm-theme', next);
-    updateThemeIcon();
-  };
-
-  function updateThemeIcon() {
-    const icon = document.getElementById('theme-icon');
-    if (!icon) return;
-    const dark = document.documentElement.getAttribute('data-theme') === 'dark';
-    icon.innerHTML = dark
-      ? '<path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" fill="currentColor"/>'
-      : '<circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/>';
-  }
 })();

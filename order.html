@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en" data-theme="dark">
+<html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
@@ -15,7 +15,6 @@
 .order-head { padding: 32px 0 24px; }
 .order-head h1 { font-family: "Newsreader", serif; font-size: clamp(36px, 4.5vw, 56px); margin: 12px 0 12px; line-height: 1.05; letter-spacing: -.02em; font-weight: 500; }
 .order-head h1 em { font-style: italic; color: var(--coral-2); }
-[data-theme="dark"] .order-head h1 em { color: var(--coral); }
 .order-head p { color: var(--ink-2); margin: 0; font-size: 17px; max-width: 60ch; }
 
 /* Stepper */
@@ -29,8 +28,7 @@
 .step-tab .num { width: 22px; height: 22px; border-radius: 50%; background: var(--paper-2); display: grid; place-items: center; font-size: 11px; font-family: "JetBrains Mono", monospace; font-weight: 600; }
 .step-tab.done .num { background: var(--coral); color: white; }
 .step-tab.active { color: var(--fg); border-bottom-color: var(--coral); font-weight: 500; }
-.step-tab.active .num { background: var(--navy-900); color: var(--cream); }
-[data-theme="dark"] .step-tab .num { background: var(--navy-100); }
+.step-tab.active .num { background: var(--navy-900); color: var(--paper); }
 
 .form-card { background: var(--card); border: 1px solid var(--card-line); border-radius: 8px; padding: 32px; }
 
@@ -47,7 +45,6 @@
 .tier-card.selected::after { content: "✓"; position: absolute; top: 12px; right: 12px; width: 20px; height: 20px; background: var(--coral); color: white; border-radius: 50%; display: grid; place-items: center; font-size: 12px; font-weight: 700; }
 .tier-card .name { font-family: "Newsreader", serif; font-size: 22px; font-weight: 600; }
 .tier-card .price { font-family: "JetBrains Mono", monospace; font-size: 14px; color: var(--coral-2); font-weight: 600; }
-[data-theme="dark"] .tier-card .price { color: var(--coral); }
 .tier-card .desc { font-size: 13px; color: var(--ink-2); }
 
 /* Form fields */
@@ -89,11 +86,9 @@
   display: flex; gap: 10px; align-items: flex-start; padding: 12px;
   background: var(--paper-2); border-radius: 6px; margin-top: 12px;
 }
-[data-theme="dark"] .checkbox-row { background: var(--navy-100); }
 .checkbox-row input { margin-top: 2px; }
 .checkbox-row label { font-size: 13px; line-height: 1.5; cursor: pointer; }
 .checkbox-row strong { color: var(--coral-2); }
-[data-theme="dark"] .checkbox-row strong { color: var(--coral); }
 
 /* Form actions */
 .form-nav { display: flex; justify-content: space-between; align-items: center; margin-top: 32px; padding-top: 24px; border-top: 1px solid var(--card-line); }
@@ -109,10 +104,8 @@
 .summary .item .name { color: var(--ink-2); }
 .summary .item .price { font-family: "JetBrains Mono", monospace; font-weight: 500; }
 .summary .item.discount .price { color: var(--coral-2); }
-[data-theme="dark"] .summary .item.discount .price { color: var(--coral); }
 .summary .total { display: flex; justify-content: space-between; padding-top: 14px; margin-top: 6px; font-family: "Newsreader", serif; font-size: 22px; font-weight: 600; border-top: 2px solid var(--card-line); }
 .summary .pay-info { margin-top: 16px; padding: 12px; background: var(--paper-2); border-radius: 6px; font-size: 12px; color: var(--ink-2); line-height: 1.5; }
-[data-theme="dark"] .summary .pay-info { background: var(--navy-100); }
 .summary .pay-info strong { color: var(--fg); }
 .summary .badges-row { display: flex; gap: 6px; flex-wrap: wrap; margin-bottom: 12px; }
 

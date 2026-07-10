@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en" data-theme="dark">
+<html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
@@ -12,7 +12,6 @@
 .page-head { padding: 64px 0 32px; }
 .page-head h1 { font-family: "Newsreader", serif; font-size: clamp(40px, 5vw, 64px); margin: 12px 0 16px; line-height: 1.05; letter-spacing: -.02em; font-weight: 500; }
 .page-head h1 em { font-style: italic; color: var(--coral-2); }
-[data-theme="dark"] .page-head h1 em { color: var(--coral); }
 .page-head p { font-size: 18px; color: var(--ink-2); max-width: 60ch; margin: 0; }
 
 .tier-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; margin: 48px 0 24px; }
@@ -26,12 +25,12 @@
   position: relative;
 }
 .tier.featured {
-  background: var(--navy-900); color: var(--cream);
+  background: var(--navy-900); color: var(--paper);
   border-color: var(--navy-900);
   transform: translateY(-12px);
   box-shadow: var(--shadow);
 }
-.tier.featured .price-num, .tier.featured h2 { color: var(--cream); }
+.tier.featured .price-num, .tier.featured h2 { color: var(--paper); }
 .tier.featured .price-old, .tier.featured .feat .desc { color: rgba(246,241,232,.7); }
 .tier.featured .feat-row { border-color: rgba(246,241,232,.15); }
 .tier.featured .tier-tag { background: var(--coral); color: white; }
@@ -69,11 +68,9 @@
 .compare table { width: 100%; border-collapse: collapse; }
 .compare th, .compare td { padding: 14px 18px; text-align: left; font-size: 13px; border-bottom: 1px solid var(--card-line); }
 .compare th { background: var(--paper-2); font-weight: 600; font-size: 12px; text-transform: uppercase; letter-spacing: .08em; color: var(--ink-2); }
-[data-theme="dark"] .compare th { background: var(--navy-100); }
 .compare td:first-child { font-weight: 500; }
 .compare th:not(:first-child), .compare td:not(:first-child) { text-align: center; min-width: 130px; }
 .compare .check { color: var(--coral-2); font-size: 16px; }
-[data-theme="dark"] .compare .check { color: var(--coral); }
 .compare .x { color: var(--muted); }
 .compare .featured-col { background: color-mix(in oklab, var(--coral) 8%, var(--card)); }
 .compare tr:last-child td { border-bottom: 0; }
@@ -86,7 +83,6 @@
 .addon .top { display: flex; justify-content: space-between; align-items: flex-start; gap: 12px; }
 .addon h3 { font-family: "Newsreader", serif; font-size: 20px; margin: 0; font-weight: 600; }
 .addon .price { font-family: "JetBrains Mono", monospace; font-size: 14px; color: var(--coral-2); font-weight: 600; white-space: nowrap; }
-[data-theme="dark"] .addon .price { color: var(--coral); }
 .addon p { font-size: 13px; color: var(--ink-2); margin: 0; line-height: 1.5; }
 .addon .meta { font-size: 12px; color: var(--muted); margin-top: 8px; padding-top: 8px; border-top: 1px solid var(--card-line); display: flex; justify-content: space-between; }
 
@@ -97,7 +93,6 @@
 .faq summary { font-family: "Newsreader", serif; font-size: 20px; font-weight: 500; cursor: pointer; list-style: none; display: flex; justify-content: space-between; gap: 16px; align-items: center; }
 .faq summary::-webkit-details-marker { display: none; }
 .faq summary::after { content: "+"; font-family: "JetBrains Mono", monospace; font-size: 24px; color: var(--coral-2); font-weight: 400; transition: transform .2s; }
-[data-theme="dark"] .faq summary::after { color: var(--coral); }
 .faq details[open] summary::after { transform: rotate(45deg); }
 .faq details p { color: var(--ink-2); margin: 12px 0 0; font-size: 15px; line-height: 1.6; }
 </style>

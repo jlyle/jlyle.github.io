@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en" data-theme="dark">
+<html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
@@ -14,7 +14,6 @@
 @media (max-width: 900px) { .about-grid { grid-template-columns: 1fr; } }
 .about-hero h1 { font-family: "Newsreader", serif; font-size: clamp(40px, 5vw, 68px); margin: 16px 0 24px; line-height: 1.05; letter-spacing: -.02em; font-weight: 500; }
 .about-hero h1 em { font-style: italic; color: var(--coral-2); }
-[data-theme="dark"] .about-hero h1 em { color: var(--coral); }
 .about-hero p.lede { font-size: 19px; color: var(--ink-2); line-height: 1.55; margin: 0 0 24px; }
 .about-hero p { font-size: 16px; color: var(--ink-2); line-height: 1.65; margin: 0 0 16px; }
 .about-hero strong { color: var(--fg); font-weight: 600; }
@@ -27,7 +26,7 @@
 .portrait {
   height: 380px; background: linear-gradient(160deg, var(--navy-800), var(--navy-900));
   position: relative; display: grid; place-items: center;
-  color: var(--cream);
+  color: var(--paper);
   overflow: hidden;
 }
 .portrait .silhouette {
@@ -46,7 +45,6 @@
 .portrait-meta { padding: 24px; }
 .portrait-meta h3 { font-family: "Newsreader", serif; font-size: 24px; margin: 0 0 4px; font-weight: 600; }
 .portrait-meta .role { color: var(--coral-2); font-size: 14px; font-weight: 500; margin-bottom: 16px; }
-[data-theme="dark"] .portrait-meta .role { color: var(--coral); }
 .portrait-meta .meta-row { display: flex; justify-content: space-between; padding: 10px 0; border-top: 1px solid var(--card-line); font-size: 13px; }
 .portrait-meta .meta-row span:first-child { color: var(--muted); text-transform: uppercase; letter-spacing: .08em; font-size: 11px; }
 .portrait-meta .meta-row span:last-child { color: var(--fg); font-weight: 500; }
@@ -61,7 +59,6 @@
 .tl-item { display: grid; grid-template-columns: 80px 1fr; gap: 32px; padding: 28px 0; position: relative; }
 @media (max-width: 600px) { .tl-item { grid-template-columns: 60px 1fr; gap: 16px; } }
 .tl-year { font-family: "JetBrains Mono", monospace; font-size: 13px; color: var(--coral-2); font-weight: 600; padding-top: 4px; }
-[data-theme="dark"] .tl-year { color: var(--coral); }
 .tl-item::before {
   content: ""; position: absolute; left: 76px; top: 32px; width: 9px; height: 9px;
   background: var(--coral); border-radius: 50%; border: 2px solid var(--paper-2);
@@ -78,14 +75,13 @@
 @media (max-width: 800px) { .belief-grid { grid-template-columns: 1fr; } }
 .belief { padding: 32px; background: var(--card); border: 1px solid var(--card-line); border-radius: var(--radius); }
 .belief .num { font-family: "JetBrains Mono", monospace; font-size: 12px; color: var(--coral-2); font-weight: 600; margin-bottom: 12px; }
-[data-theme="dark"] .belief .num { color: var(--coral); }
 .belief h3 { font-family: "Newsreader", serif; font-size: 24px; margin: 0 0 12px; font-weight: 600; letter-spacing: -.01em; }
 .belief p { font-size: 15px; color: var(--ink-2); margin: 0; line-height: 1.6; }
 .belief blockquote { font-family: "Newsreader", serif; font-style: italic; font-size: 17px; color: var(--fg); margin: 12px 0 0; padding: 12px 0 0; border-top: 1px solid var(--card-line); }
 
 /* Stats strip */
 .stats {
-  padding: 64px 0; background: var(--navy-900); color: var(--cream);
+  padding: 64px 0; background: var(--navy-900); color: var(--paper);
 }
 .stats-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 32px; }
 @media (max-width: 700px) { .stats-grid { grid-template-columns: 1fr 1fr; } }

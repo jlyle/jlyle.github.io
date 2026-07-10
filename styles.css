@@ -23,29 +23,6 @@
   --shadow: 0 1px 0 rgba(17,21,28,.04), 0 12px 40px -16px rgba(17,21,28,.18);
   --radius: 6px;
   --maxw: 1200px;
-  /* Fixed light color for text/borders on permanently-dark surfaces (navy-900 chips,
-     avatars, hero banners). Does not flip with theme — those surfaces don't either. */
-  --cream: #f6f1e8;
-}
-[data-theme="dark"] {
-  --bg: #0b1322;
-  --fg: #e8ecf3;
-  --paper: #0b1322;
-  /* Elevation ramp, each step a bit lighter than the last so alternating
-     section backgrounds and card surfaces read as deliberate layers
-     instead of a jarring jump: bg < paper-2 < card < card-line. */
-  --paper-2: #101a2e;
-  --ink: #e8ecf3;
-  --ink-2: #aab3c4;
-  --muted: #8893a8;
-  --line: #24314d;
-  --card: #141f37;
-  --card-line: #2c3e63;
-  --navy-100: #1a2742;
-  --shadow: inset 0 1px 0 rgba(255,255,255,.05), 0 1px 0 rgba(0,0,0,.3), 0 20px 50px -20px rgba(0,0,0,.6);
-  /* Brighten the coral text/link accent so it pops against dark backgrounds
-     instead of the muddier shade tuned for light paper. */
-  --coral-2: var(--coral);
 }
 
 * { box-sizing: border-box; }
@@ -84,7 +61,7 @@ button { font-family: inherit; cursor: pointer; }
 .brand-mark {
   width: 32px; height: 32px;
   background: var(--navy-900);
-  color: var(--cream);
+  color: var(--paper);
   display: grid; place-items: center;
   border-radius: 4px;
   font-family: "JetBrains Mono", monospace;
@@ -107,7 +84,7 @@ button { font-family: inherit; cursor: pointer; }
   border-radius: var(--radius); border: 1px solid transparent;
   transition: all .15s; white-space: nowrap;
 }
-.btn-primary { background: var(--navy-900); color: var(--cream); }
+.btn-primary { background: var(--navy-900); color: var(--paper); }
 .btn-primary:hover { background: var(--navy-800); transform: translateY(-1px); }
 .btn-coral { background: var(--coral); color: white; }
 .btn-coral:hover { background: var(--coral-2); }
@@ -125,12 +102,11 @@ button { font-family: inherit; cursor: pointer; }
   border: 1px solid var(--line);
 }
 .badge-vet {
-  background: var(--navy-900); color: var(--cream);
+  background: var(--navy-900); color: var(--paper);
   border-color: var(--navy-800);
 }
 .badge-vet .star { color: var(--gold); }
 .badge-coral { background: color-mix(in oklab, var(--coral) 15%, var(--bg)); color: var(--coral-2); border-color: color-mix(in oklab, var(--coral) 30%, transparent); }
-[data-theme="dark"] .badge-coral { color: var(--coral); }
 
 /* Eyebrow */
 .eyebrow {
@@ -146,7 +122,6 @@ button { font-family: inherit; cursor: pointer; }
   border: 1px solid var(--card-line);
   border-radius: var(--radius);
   padding: 24px;
-  box-shadow: var(--shadow);
 }
 
 /* Section */
@@ -169,14 +144,6 @@ footer {
 .footer-grid a { color: var(--ink-2); }
 .footer-grid a:hover { color: var(--fg); }
 .footer-bottom { display: flex; justify-content: space-between; align-items: center; margin-top: 48px; padding-top: 24px; border-top: 1px solid var(--line); font-size: 13px; color: var(--muted); }
-
-/* Theme toggle */
-.theme-toggle {
-  width: 36px; height: 36px; display: grid; place-items: center;
-  border-radius: var(--radius); border: 1px solid var(--line);
-  background: transparent; color: var(--fg);
-}
-.theme-toggle:hover { background: var(--paper-2); }
 
 /* Utility */
 .grid { display: grid; gap: 24px; }

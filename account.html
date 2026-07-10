@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en" data-theme="dark">
+<html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
@@ -17,7 +17,7 @@
   border-radius: 8px; padding: 20px; position: sticky; top: 80px;
 }
 .side .who { display: flex; gap: 12px; align-items: center; padding-bottom: 16px; border-bottom: 1px solid var(--card-line); margin-bottom: 16px; }
-.side .who .ava { width: 40px; height: 40px; border-radius: 50%; background: var(--navy-900); color: var(--cream); display: grid; place-items: center; font-weight: 600; font-size: 14px; flex-shrink: 0; }
+.side .who .ava { width: 40px; height: 40px; border-radius: 50%; background: var(--navy-900); color: var(--paper); display: grid; place-items: center; font-weight: 600; font-size: 14px; flex-shrink: 0; }
 .side .who .name { font-weight: 600; font-size: 14px; }
 .side .who .tier { font-size: 12px; color: var(--muted); font-family: "JetBrains Mono", monospace; }
 .side nav { display: flex; flex-direction: column; gap: 2px; }
@@ -26,7 +26,7 @@
   display: flex; align-items: center; gap: 10px; transition: all .1s;
 }
 .side nav a:hover { background: var(--paper-2); color: var(--fg); }
-.side nav a.active { background: var(--navy-900); color: var(--cream); }
+.side nav a.active { background: var(--navy-900); color: var(--paper); }
 .side nav a .ic { width: 16px; height: 16px; flex-shrink: 0; }
 .side nav .nav-section { font-size: 11px; text-transform: uppercase; letter-spacing: .1em; color: var(--muted); padding: 12px 12px 4px; font-weight: 600; }
 
@@ -50,7 +50,6 @@
   padding: 4px 10px; background: color-mix(in oklab, #2f7a4f 15%, transparent);
   color: var(--green); border-radius: 100px; font-size: 12px; font-weight: 600;
 }
-[data-theme="dark"] .status-pill { background: color-mix(in oklab, #2f7a4f 25%, transparent); color: #6fc28d; }
 .status-pill .dot { width: 6px; height: 6px; border-radius: 50%; background: currentColor; }
 
 /* Timeline (project) */
@@ -68,7 +67,6 @@
 /* Stat cards */
 .mini-stats { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
 .mini-stat { padding: 16px; background: var(--paper-2); border-radius: 6px; }
-[data-theme="dark"] .mini-stat { background: var(--navy-100); }
 .mini-stat .v { font-family: "Newsreader", serif; font-size: 28px; font-weight: 600; line-height: 1; letter-spacing: -.02em; }
 .mini-stat .l { font-size: 11px; color: var(--muted); margin-top: 4px; text-transform: uppercase; letter-spacing: .08em; }
 
@@ -83,7 +81,6 @@
   display: grid; place-items: center; font-size: 11px; font-weight: 700;
   font-family: "JetBrains Mono", monospace; color: var(--ink-2);
 }
-[data-theme="dark"] .file .ext { background: var(--navy-100); }
 .file .ext.docx { color: #2b5fb8; }
 .file .ext.pdf { color: #c5392f; }
 .file .ext.txt { color: var(--ink-2); }
@@ -96,10 +93,9 @@
 /* Messages */
 .thread { display: flex; flex-direction: column; gap: 12px; max-height: 380px; overflow-y: auto; padding-right: 8px; }
 .msg { display: flex; gap: 10px; }
-.msg .ava { width: 28px; height: 28px; border-radius: 50%; background: var(--navy-900); color: var(--cream); display: grid; place-items: center; font-size: 11px; font-weight: 600; flex-shrink: 0; }
+.msg .ava { width: 28px; height: 28px; border-radius: 50%; background: var(--navy-900); color: var(--paper); display: grid; place-items: center; font-size: 11px; font-weight: 600; flex-shrink: 0; }
 .msg.you .ava { background: var(--coral); }
 .msg .body { background: var(--paper-2); padding: 10px 14px; border-radius: 8px; font-size: 13px; line-height: 1.5; max-width: 88%; }
-[data-theme="dark"] .msg .body { background: var(--navy-100); }
 .msg .body .who { font-size: 11px; color: var(--muted); font-weight: 600; margin-bottom: 2px; }
 .msg .ts { font-size: 11px; color: var(--muted); font-family: "JetBrains Mono", monospace; margin-top: 4px; }
 .msg-input { display: flex; gap: 8px; margin-top: 16px; padding-top: 16px; border-top: 1px solid var(--card-line); }
@@ -131,8 +127,6 @@
 .inv .st { padding: 3px 8px; border-radius: 100px; font-size: 11px; font-weight: 600; }
 .inv .st.paid { background: color-mix(in oklab, #2f7a4f 15%, transparent); color: var(--green); }
 .inv .st.due { background: color-mix(in oklab, var(--coral) 15%, transparent); color: var(--coral-2); }
-[data-theme="dark"] .inv .st.due { color: var(--coral); }
-[data-theme="dark"] .inv .st.paid { background: color-mix(in oklab, #2f7a4f 25%, transparent); color: #6fc28d; }
 
 .notice {
   display: flex; gap: 12px; align-items: flex-start;
@@ -141,7 +135,6 @@
   border-radius: 6px; font-size: 13px; margin-bottom: 24px;
 }
 .notice strong { color: var(--coral-2); }
-[data-theme="dark"] .notice strong { color: var(--coral); }
 </style>
 </head>
 <body>

@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en" data-theme="dark">
+<html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
@@ -12,7 +12,6 @@
 .page-head { padding: 64px 0 40px; }
 .page-head h1 { font-family: "Newsreader", serif; font-size: clamp(40px, 5vw, 64px); margin: 12px 0 16px; line-height: 1.05; letter-spacing: -.02em; font-weight: 500; }
 .page-head h1 em { font-style: italic; color: var(--coral-2); }
-[data-theme="dark"] .page-head h1 em { color: var(--coral); }
 .page-head p { font-size: 18px; color: var(--ink-2); max-width: 60ch; margin: 0; }
 
 .filters { display: flex; gap: 8px; flex-wrap: wrap; margin: 32px 0 0; padding-bottom: 32px; border-bottom: 1px solid var(--line); }
@@ -23,7 +22,7 @@
   font-family: inherit; transition: all .15s;
 }
 .filter:hover { border-color: var(--fg); color: var(--fg); }
-.filter.active { background: var(--navy-900); border-color: var(--navy-900); color: var(--cream); }
+.filter.active { background: var(--navy-900); border-color: var(--navy-900); color: var(--paper); }
 
 .sample-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 32px; margin: 48px 0 80px; }
 @media (max-width: 900px) { .sample-grid { grid-template-columns: 1fr; } }
@@ -41,7 +40,6 @@
   position: relative;
   border-bottom: 1px solid var(--card-line);
 }
-[data-theme="dark"] .sample-thumb { background: linear-gradient(140deg, var(--navy-100), var(--paper-2)); }
 .mini-doc {
   background: white; color: #1a1a1a;
   border-radius: 3px; padding: 18px 20px;
@@ -89,9 +87,7 @@
   border-radius: 4px; font-size: 13px;
   display: flex; align-items: center; gap: 10px;
 }
-[data-theme="dark"] .outcome { background: var(--navy-100); }
 .outcome .arrow { color: var(--coral-2); font-weight: 700; font-family: "JetBrains Mono", monospace; }
-[data-theme="dark"] .outcome .arrow { color: var(--coral); }
 .outcome .from { color: var(--muted); text-decoration: line-through; }
 .outcome .to { font-weight: 600; }
 
