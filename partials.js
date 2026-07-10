@@ -87,7 +87,7 @@
     if (footerMount) footerMount.outerHTML = renderFooter();
 
     // restore theme
-    const saved = localStorage.getItem('jm-theme') || 'light';
+    const saved = localStorage.getItem('jm-theme') || 'dark';
     document.documentElement.setAttribute('data-theme', saved);
     updateThemeIcon();
   };
